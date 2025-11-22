@@ -1,0 +1,112 @@
+*{
+    background-color: #101418;
+}
+.Wiki{
+    color: white;
+    justify-self: center;
+    line-height: 10px;
+    padding-top: 40px;
+}
+.Wiki h2{
+    font-weight: 400;
+    font-size: 24px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.Wiki h2 span{
+    font-size: 50px;
+}
+.Wiki p{
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    justify-self: center;
+}
+img{
+    width: 250px;
+    position: relative;
+    top: 100px;
+    left: 650px;
+}
+
+.position{
+    line-height: 10px;
+}
+.position h1{
+    color: #88a2e3;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 20px;
+}
+
+.position p{
+    color: #A2A9B1;
+    font-size: 13px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.position1{
+    position: absolute;
+    top: 170px;
+    left: 580px;
+}
+.position2{
+    position: absolute;
+    top: 250px;
+    left: 520px;
+}
+.position3{
+    position: absolute;
+    top: 330px;
+    left: 500px;
+}
+.position4{
+    position: absolute;
+    top: 410px;
+    left: 520px;
+}
+.position5{
+    position: absolute;
+    top: 490px;
+    left: 580px;
+}
+.position6{
+    position: absolute;
+    top: 170px;
+    right: 560px;
+}
+.position7{
+    position: absolute;
+    top: 250px;
+    right: 500px;
+}
+.position8{
+    position: absolute;
+    top: 330px;
+    right: 460px;
+}
+.position9{
+    position: absolute;
+    top: 410px;
+    right: 500px;
+}
+.position10{
+    position: absolute;
+    top: 490px;
+    right: 560px;
+}
+.search-bar{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    top: 580px;
+    left: 600px;
+}
+    
+.search-bar input{
+    width: 350px;
+    height: 40px;
+}
+.search-bar button{
+    background-color: #3366cc;
+}
